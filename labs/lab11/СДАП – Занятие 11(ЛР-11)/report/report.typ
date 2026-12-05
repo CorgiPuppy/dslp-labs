@@ -94,7 +94,6 @@
 
 #pagebreak()
 
-/*
 #align(center, block[
 	= Задание 1
 ])
@@ -103,21 +102,32 @@
 ])
 #let codeblock = read("../Задание 1/src/graph.cpp")
 #raw(codeblock, block: true, lang: "c++")
-#let printblock = read("../Задание 1/assets/graph2.txt")
+#let printblock = read("../Задание 1/assets/graph1.txt")
 #raw(printblock, block: true)
-#let printblock = read("../Задание 1/assets/graph2-report.txt")
+#let printblock = read("../Задание 1/assets/graph.txt")
 #raw(printblock, block: true)
 
+#let codeblock = read("../Задание 1/src/wgraph.cpp")
+#raw(codeblock, block: true, lang: "c++")
+#let printblock = read("../Задание 1/assets/wgraph1.txt")
+#raw(printblock, block: true)
+#let printblock = read("../Задание 1/assets/wgraph.txt")
+#raw(printblock, block: true)
+
+#let codeblock = read("../Задание 1/src/shortpath_dijkstra.cpp")
+#raw(codeblock, block: true, lang: "c++")
+#let printblock = read("../Задание 1/assets/shortpath_dijkstra.txt")
+#raw(printblock, block: true)
 #let count = 1
 #while count <= 2 {
 	let caption-text = if count > 1 {
-		[Авторская иллюстрация программы graph.cpp (продолжение)]
+		[Авторская иллюстрация программы shortpath_dijkstra.cpp (продолжение)]
 	} else {
-		[Авторская иллюстрация программы graph.cpp]
+		[Авторская иллюстрация программы shortpath_dijkstra.cpp]
 	}
 
 	figure(
-		image("../Задание 1/assets/graph2-" + str(count) + ".png"),
+		image("../Задание 1/assets/shortpath_dijkstra-" + str(count) + ".png"),
 		caption: caption-text,
 		supplement: [Рис.],
 	)
@@ -126,7 +136,7 @@
 }
 
 #pagebreak()
-
+/*
 #align(center, block[
 	= Задание 2
 ])
