@@ -136,49 +136,34 @@
 }
 
 #pagebreak()
-/*
+
 #align(center, block[
 	= Задание 2
 ])
 #align(center, block[
 	== Задание 2-1
 ])
-#let codeblock = read("../Задание 2/src/main.cpp")
+#let codeblock = read("../Задание 2/Задание 2-1/src/main.cpp")
 #raw(codeblock, block: true, lang: "c++")
-#let codeblock = read("../Задание 2/src/graphs.py")
-#raw(codeblock, block: true, lang: "python")
+#let printblock = read("../Задание 2/Задание 2-1/assets/wgraph_a.txt")
+#raw(printblock, block: true)
+#let printblock = read("../Задание 2/Задание 2-1/assets/main_a.txt")
+#raw(printblock, block: true)
+#let printblock = read("../Задание 2/Задание 2-1/assets/wgraph_b.txt")
+#raw(printblock, block: true)
+#let printblock = read("../Задание 2/Задание 2-1/assets/main_b.txt")
+#raw(printblock, block: true)
+
 #align(center, block[
-	=== Задание 2-1a-2a
+	== Задание 2-2
 ])
-#let printblock = read("../Задание 2/assets/graph_0-15.txt")
+#let codeblock = read("../Задание 2/Задание 2-2/src/main.cpp")
+#raw(codeblock, block: true, lang: "c++")
+#let printblock = read("../Задание 2/Задание 2-1/assets/wgraph_a.txt")
 #raw(printblock, block: true)
-#let printblock = read("../Задание 2/assets/main_0-15.txt")
+#let printblock = read("../Задание 2/Задание 2-2/assets/main_a.txt")
 #raw(printblock, block: true)
-#figure(
-	image("../Задание 2/assets/graph_0-15.png"),
-	caption: [Авторское создание графа, используя программу #emph[graphs.py] и #emph[NetworkX]],
-	supplement: [Рис.],
-)
-#align(center, block[
-	=== Задание 2-1b-2b
-])
-#let printblock = read("../Задание 2/assets/graph_0-7.txt")
+#let printblock = read("../Задание 2/Задание 2-1/assets/wgraph_b.txt")
 #raw(printblock, block: true)
-#let printblock = read("../Задание 2/assets/main_0-7.txt")
+#let printblock = read("../Задание 2/Задание 2-2/assets/main_b.txt")
 #raw(printblock, block: true)
-#figure(
-	image("../Задание 2/assets/graph_0-7.png"),
-	caption: [Авторское создание графа, используя программу #emph[graphs.py] и #emph[NetworkX]],
-	supplement: [Рис.],
-)
-#align(center, block[
-	== Задание 2-3
-])
-#let codeblock = read("../Задание 2/src/digraphs.py")
-#raw(codeblock, block: true, lang: "python")
-#figure(
-	image("../Задание 2/assets/digraphs.png"),
-	caption: [Авторское создание графа, используя программу #emph[digraphs.py] и #emph[NetworkX]],
-	supplement: [Рис.],
-)
-*/
