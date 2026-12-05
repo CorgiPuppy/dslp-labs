@@ -1,0 +1,40 @@
+
+The map dict is: 
+	KEY	ELEMENT
+	1	40
+	2	30
+	3	60
+	4	20
+	5	50
+	6	50
+	7	10
+
+
+The map dict2 after assigning from dict is : 
+	KEY	ELEMENT
+	1	40
+	2	30
+	3	60
+	4	20
+	5	50
+	6	50
+	7	10
+
+
+dict2 after removal of elements less than key=3 : 
+	KEY	ELEMENT
+	3	60
+	4	20
+	5	50
+	6	50
+	7	10
+
+dict2.erase(4) : 1 removed 
+	KEY	ELEMENT
+	3	60
+	5	50
+	6	50
+	7	10
+
+dict.lower_bound(5) : 	KEY = 5		ELEMENT = 50
+dict.upper_bound(5) : 	KEY = 6		ELEMENT = 50

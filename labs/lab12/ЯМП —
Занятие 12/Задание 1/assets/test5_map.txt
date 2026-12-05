@@ -1,0 +1,17 @@
+Employees[104]=Dima
+
+Map size: 5
+
+Natural Order:
+	101: Nikita
+	102: Ivan
+	103: Dasha
+	104: Dima
+	105: Peter
+
+Reverse Order:
+	105: Peter
+	104: Dima
+	103: Dasha
+	102: Ivan
+	101: Nikita

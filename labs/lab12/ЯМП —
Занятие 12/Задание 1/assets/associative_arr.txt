@@ -1,0 +1,10 @@
+The marks of all student are
+  Alex: 99
+  Mariya: 78
+  Petr: 100
+  Semen: 84
+  Sergey: 91
+
+the marks of Computer geek Petr are 100
+the marks of Computer geek Alex are 99
+the marks of Computer geek Semen are 84
